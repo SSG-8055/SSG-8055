@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:1A2980,50:26D0CE,100:1A2980&text=Shaurya%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Products%20with%20AI,%20Algorithms%20%26%20Ambition.&descAlignY=60&descSize=20"/>
 
 # 👋 Hi, I'm **Shaurya Sharma**
 
