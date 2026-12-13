@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./intr.svg" width="100%" alt="Shaurya Sharma, IIT (BHU) Varanasi '30. AI Enthusiast, Competitive Programmer, Hackathon Builder"/>
+<img src="./intro (1).svg" width="100%" alt="Shaurya Sharma, IIT (BHU) Varanasi '30. AI Enthusiast, Competitive Programmer, Hackathon Builder"/>
  
 [Email](mailto:ssg812657@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ssg8055) • [Codeforces](https://codeforces.com/profile/ShauryaS_8055) • [Kaggle](https://www.kaggle.com/ssg8055) • [Chess.com](https://www.chess.com/member/SSGGG_8055)
  
@@ -79,7 +79,7 @@ while (alive) {
  
 <div align="center">
  
-<img src="./outo.svg" width="100%" alt="Thanks for visiting! Stay curious. Build consistently. Keep improving."/>
+<img src="./outro (1).svg" width="100%" alt="Thanks for visiting! Stay curious. Build consistently. Keep improving."/>
  
 </div>
  
