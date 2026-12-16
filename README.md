@@ -31,10 +31,10 @@ I’m an undergraduate at **IIT (BHU) Varanasi** who enjoys turning ideas into i
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="TensorFlow, PyTorch"/><br/>
 `LangChain` `Hugging Face` `OpenAI` `Google Gemini`
 
-**Full Stack**<br/>
+**Full Stack(AI helps me in this) XD**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,html,css,tailwind" alt="React, Next.js, Node.js, Express, MongoDB, Firebase, HTML, CSS, Tailwind"/>
 
-**Tools**<br/>
+**Tools(Learning Phase)-->**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" alt="Git, GitHub, Docker, Linux, VS Code, Postman"/>
 
 </div>
