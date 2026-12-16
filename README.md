@@ -72,7 +72,7 @@ My solutions and approaches: DP, graphs, binary search, greedy and data structur
 | 🛠️ Sangyan Hackathon, SNTC IIT (BHU) | **4th Position** | End-to-end product prototyping |
 | ⚡ NodeQuest, IEEE SB IIT (BHU) | **9th Rank (Top 10)** | Rapid MVP development |
 | ➗ Integral Cup, National Mathematics Tournament | **AIR 1336** | Advanced mathematical reasoning |
-| 🇮🇳 Smart India Hackathon | **Qualified** | National innovation challenge |
+| 🇮🇳 Smart India Hackathon | **Qualified for internal hackathon stage** | National innovation challenge |
 | 🧭 AtomQuest | **Working Prototype Round** | Built ZoneSense |
 | 👥 ATH Hackathon | **Participant** | Team prototyping |
 
