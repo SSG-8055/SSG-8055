@@ -44,27 +44,27 @@ I’m an undergraduate at **IIT (BHU) Varanasi** who enjoys turning ideas into i
 <table>
 <tr>
 <td colspan="2">
-<a href="https://github.com/SSG-8055/SmartJourney-AI"><img src="./cards/smartjourney.svg" width="100%" alt="SmartJourney AI: budget-first travel referee for everyday India. Finalist, Rack It Up 2026."/></a>
+<a href="https://github.com/SSG-8055/SmartJourney-AI"><img src="./smartjourney.svg" width="100%" alt="SmartJourney AI: budget-first travel referee for everyday India. Finalist, Rack It Up 2026."/></a>
 <p align="center"><sub><a href="https://github.com/SSG-8055/SmartJourney-AI">Repo</a> · <a href="https://rack-it-up-zeta.vercel.app">Live demo</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%">
-<a href="https://github.com/SSG-8055/LanguageLearner"><img src="./cards/babelfire.svg" width="100%" alt="Babelfire: learn any of 52 languages by talking. Live."/></a>
+<a href="https://github.com/SSG-8055/LanguageLearner"><img src="./babelfire.svg" width="100%" alt="Babelfire: learn any of 52 languages by talking. Live."/></a>
 <p align="center"><sub><a href="https://github.com/SSG-8055/LanguageLearner">Repo</a> · <a href="https://language-learner-ivory.vercel.app">Live app</a></sub></p>
 </td>
 <td width="50%">
-<a href="https://github.com/SSG-8055/Attendence-calculator"><img src="./cards/bunkwise.svg" width="100%" alt="Bunkwise: subject-wise attendance calculator for B.Tech students. Live."/></a>
+<a href="https://github.com/SSG-8055/Attendence-calculator"><img src="./bunkwise.svg" width="100%" alt="Bunkwise: subject-wise attendance calculator for B.Tech students. Live."/></a>
 <p align="center"><sub><a href="https://github.com/SSG-8055/Attendence-calculator">Repo</a> · <a href="https://attendence-calculator-lake.vercel.app">Live app</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%">
-<a href="https://github.com/SSG-8055/andaaz-se"><img src="./cards/andaaz-se.svg" width="100%" alt="Andaaz Se: turns Hindi cooking commentary and video into a recipe. Built for Winter Hacks."/></a>
+<a href="https://github.com/SSG-8055/andaaz-se"><img src="./andaaz-se.svg" width="100%" alt="Andaaz Se: turns Hindi cooking commentary and video into a recipe. Built for Winter Hacks."/></a>
 <p align="center"><sub><a href="https://github.com/SSG-8055/andaaz-se">Repo</a> · <a href="https://andaaz-se-yexkm8.amplify.app">Live demo</a></sub></p>
 </td>
 <td width="50%">
-<a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge-2-powered-by-Huawei"><img src="./cards/icpc.svg" width="100%" alt="ICPC 2026 Online Challenge: C++17 heuristic solver for Multi-Agent Collaboration Routing."/></a>
+<a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge-2-powered-by-Huawei"><img src="./icpc.svg" width="100%" alt="ICPC 2026 Online Challenge: C++17 heuristic solver for Multi-Agent Collaboration Routing."/></a>
 <p align="center"><sub><a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge-2-powered-by-Huawei">Repo</a></sub></p>
 </td>
 </tr>
@@ -116,6 +116,6 @@ while (alive) {
 
 **Building Intelligent Products with AI, Algorithms & Ambition.**
 
-<img src="./outro.svg" width="100%" alt="Thanks for stopping by. Stay curious, build consistently, keep improving."/>
+<img src="./outro.svg" width="100%" alt="Thanks for visiting! Stay curious. Build consistently. Keep improving."/>
 
 </div>
