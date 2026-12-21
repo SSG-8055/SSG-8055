@@ -39,27 +39,38 @@ I’m an undergraduate at **IIT (BHU) Varanasi** who enjoys turning ideas into i
 
 </div>
 
-## 💡 Featured Projects
+## 💡 What I’ve Built
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<h3>✈️ <a href="https://github.com/SSG-8055/SmartJourney-AI">SmartJourney AI</a></h3>
-An LLM-powered travel assistant that turns plain-language requirements into personalized itineraries, destination suggestions and travel tips.<br/><br/>
-<code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini API</code>
+<td colspan="2">
+<a href="https://github.com/SSG-8055/SmartJourney-AI"><img src="./cards/smartjourney.svg" width="100%" alt="SmartJourney AI: budget-first travel referee for everyday India. Finalist, Rack It Up 2026."/></a>
+<p align="center"><sub><a href="https://github.com/SSG-8055/SmartJourney-AI">Repo</a> · <a href="https://rack-it-up-zeta.vercel.app">Live demo</a></sub></p>
 </td>
-<td width="33%" valign="top">
-<h3>🤖 AI Chatbot</h3>
-A context-aware conversational app with chat history, built to explore LLMs and prompt engineering.<br/><br/>
-<code>Python</code> <code>Flask</code> <code>LLM APIs</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/SSG-8055/LanguageLearner"><img src="./cards/babelfire.svg" width="100%" alt="Babelfire: learn any of 52 languages by talking. Live."/></a>
+<p align="center"><sub><a href="https://github.com/SSG-8055/LanguageLearner">Repo</a> · <a href="https://language-learner-ivory.vercel.app">Live app</a></sub></p>
 </td>
-<td width="33%" valign="top">
-<h3>🏆 <a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge">ICPC 2026 Online Challenge</a></h3>
-My solutions and approaches: DP, graphs, binary search, greedy and data structures.<br/><br/>
-<code>C++</code> <code>STL</code>
+<td width="50%">
+<a href="https://github.com/SSG-8055/Attendence-calculator"><img src="./cards/bunkwise.svg" width="100%" alt="Bunkwise: subject-wise attendance calculator for B.Tech students. Live."/></a>
+<p align="center"><sub><a href="https://github.com/SSG-8055/Attendence-calculator">Repo</a> · <a href="https://attendence-calculator-lake.vercel.app">Live app</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/SSG-8055/andaaz-se"><img src="./cards/andaaz-se.svg" width="100%" alt="Andaaz Se: turns Hindi cooking commentary and video into a recipe. Built for Winter Hacks."/></a>
+<p align="center"><sub><a href="https://github.com/SSG-8055/andaaz-se">Repo</a> · <a href="https://andaaz-se-yexkm8.amplify.app">Live demo</a></sub></p>
+</td>
+<td width="50%">
+<a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge-2-powered-by-Huawei"><img src="./cards/icpc.svg" width="100%" alt="ICPC 2026 Online Challenge: C++17 heuristic solver for Multi-Agent Collaboration Routing."/></a>
+<p align="center"><sub><a href="https://github.com/SSG-8055/ICPC-2026-Online-Challenge-2-powered-by-Huawei">Repo</a></sub></p>
 </td>
 </tr>
 </table>
+
+**Also:** a set of ML and data notebooks, from my [first EDA project](https://github.com/SSG-8055/Minor_Project_EDA_1) to [minor projects 2–7](https://github.com/SSG-8055?tab=repositories&q=minor) in Python and Jupyter.
 
 🚧 **In progress:** AI PDF Assistant, Voice AI, SaaS and automation tools
 
@@ -67,6 +78,7 @@ My solutions and approaches: DP, graphs, binary search, greedy and data structur
 
 | Event | Result | Highlight |
 |---|---|---|
+| 🧳 Rack It Up 2026 hackathon | 🏁 **Finalist, Team SuperNova** | Built SmartJourney AI in 48 hours |
 | 🔐 dark0de Cybersecurity, COPS IIT (BHU) | 🥈 **Runner-Up** | Digital investigation and security challenges |
 | 🚀 Google Startup Weekend | **Finalist, Team Lead** | Led idea validation, business model, MVP and pitch |
 | 🛠️ Sangyan Hackathon, SNTC IIT (BHU) | **4th Position** | End-to-end product prototyping |
@@ -104,6 +116,6 @@ while (alive) {
 
 **Building Intelligent Products with AI, Algorithms & Ambition.**
 
-<img src="./outro.svg" width="100%" alt="Thanks for visiting! Stay curious. Build consistently. Keep improving."/>
+<img src="./outro.svg" width="100%" alt="Thanks for stopping by. Stay curious, build consistently, keep improving."/>
 
 </div>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 284" width="1100" height="284" role="img" aria-label="SmartJourney AI: Budget-first travel referee for everyday India: ranks metro, bus, auto and cab by rupees, minutes, est. traffic and CO₂, explains its pick, and finds a fare-split buddy.">
+<title>SmartJourney AI</title>
+<style>
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}
+.t{font-size:24px;font-weight:700;fill:#e6edf3}
+.desc{font-size:15.5px;fill:#9aa7b4}
+.pill{font-size:13px;fill:#b6c2cf;text-anchor:middle}
+.status{font-size:15px;font-weight:600}
+.foot{font-size:12.5px;fill:#6e7a87}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bar{animation:bar 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(.7);opacity:.5}50%{transform:scale(1.25);opacity:0}}
+@keyframes bar{0%,100%{opacity:.75}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="282" rx="16" fill="#0d1117" stroke="#262c36" stroke-width="1.5"/>
+<rect x="12" y="22" width="4" height="240" rx="2" fill="url(#acc)" class="bar"/>
+<text x="40" y="58" class="t">SmartJourney AI</text>
+<text x="40" y="96" class="desc">Budget-first travel referee for everyday India: ranks</text><text x="40" y="119" class="desc">metro, bus, auto and cab by rupees, minutes, est. traffic</text><text x="40" y="142" class="desc">and CO₂, explains its pick, and finds a fare-split buddy.</text>
+<rect x="40" y="179" width="101" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="91" y="198" class="pill">TypeScript</text><rect x="151.39999999999998" y="179" width="79" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="191" y="198" class="pill">Next.js</text><rect x="240.17999999999998" y="179" width="147" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="314" y="198" class="pill">LLM + rule-based</text>
+<text x="40" y="241" class="status" fill="#2dd4bf">Finalist · Rack It Up 2026 hackathon</text>
+<text x="40" y="267" class="foot">Team SuperNova · 48-hour build · 35 cities · 6 languages</text>
+<path d="M700 112 H1020" stroke="#2b3342" stroke-width="2" stroke-dasharray="4 6"/><circle r="5" fill="#2dd4bf"><animateMotion dur="7s" repeatCount="indefinite" path="M700 112 H1020" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.85;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="700" cy="112" r="26" fill="#111a24" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.5"/><text x="700" y="117" style="font-size:13px;font-weight:600;fill:#e6edf3;text-anchor:middle">Plan</text><text x="700" y="162" style="font-size:12px;fill:#6e7a87;text-anchor:middle">one line → priced days</text><circle cx="860" cy="112" r="26" fill="#111a24" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.5"/><text x="860" y="117" style="font-size:13px;font-weight:600;fill:#e6edf3;text-anchor:middle">Move</text><text x="860" y="162" style="font-size:12px;fill:#6e7a87;text-anchor:middle">₹ · min · CO₂ ranked</text><circle cx="1020" cy="112" r="26" fill="#111a24" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.5"/><text x="1020" y="117" style="font-size:13px;font-weight:600;fill:#e6edf3;text-anchor:middle">Match</text><text x="1020" y="162" style="font-size:12px;fill:#6e7a87;text-anchor:middle">split the fare</text>
+</svg>

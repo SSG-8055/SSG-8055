@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 262" width="540" height="262" role="img" aria-label="Babelfire: Learn any of 52 languages by talking, in your own mother tongue or in Hinglish, with a voice tutor.">
+<title>Babelfire</title>
+<style>
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}
+.t{font-size:24px;font-weight:700;fill:#e6edf3}
+.desc{font-size:15.5px;fill:#9aa7b4}
+.pill{font-size:13px;fill:#b6c2cf;text-anchor:middle}
+.status{font-size:15px;font-weight:600}
+.foot{font-size:12.5px;fill:#6e7a87}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bar{animation:bar 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(.7);opacity:.5}50%{transform:scale(1.25);opacity:0}}
+@keyframes bar{0%,100%{opacity:.75}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect x="1" y="1" width="538" height="260" rx="16" fill="#0d1117" stroke="#262c36" stroke-width="1.5"/>
+<rect x="12" y="22" width="4" height="218" rx="2" fill="url(#acc)" class="bar"/>
+<text x="40" y="58" class="t">Babelfire</text>
+<text x="40" y="96" class="desc">Learn any of 52 languages by talking, in your own</text><text x="40" y="119" class="desc">mother tongue or in Hinglish, with a voice tutor.</text>
+<rect x="40" y="156" width="101" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="91" y="175" class="pill">TypeScript</text><rect x="151.39999999999998" y="156" width="79" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="191" y="175" class="pill">Next.js</text><rect x="240.17999999999998" y="156" width="101" height="28" rx="14" fill="#1c2230" stroke="#2b3342"/><text x="291" y="175" class="pill">PostgreSQL</text>
+<circle cx="47" cy="213" r="9" fill="#3fb950" opacity=".25" class="pulse"/><circle cx="47" cy="213" r="5" fill="#3fb950"/><text x="62" y="218" class="status" fill="#3fb950">Live · 11,648 lessons</text>
+<text x="40" y="244" class="foot">LanguageLearner · language-learner-ivory.vercel.app</text>
+
+</svg>
